@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">RunWeather</string>
+    <string name="search_hint">Enter city name</string>
+    <string name="search_button">Check Weather</string>
+    <string name="temperature_label">Temp</string>
+    <string name="wind_label">Wind</string>
+    <string name="rain_label">Rain</string>
+    <string name="running_score_label">Running Score</string>
+    <string name="loading_message">Fetching weather data…</string>
+    <string name="error_city_not_found">City not found. Please try another name.</string>
+    <string name="error_network">Network error. Check your connection.</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_info">Info</string>
+    <string name="info_title">About RunWeather</string>
+    <string name="info_description">RunWeather calculates a Running Score based on current weather conditions to help you decide if it\'s a good day to go for a run.</string>
+    <string name="score_perfect">Perfect for running!</string>
+    <string name="score_good">Good conditions</string>
+    <string name="score_manageable">Manageable, dress appropriately</string>
+    <string name="score_challenging">Challenging conditions</string>
+    <string name="score_stay_inside">Stay inside today!</string>
+    <string name="score_info_title">How is the score calculated?</string>
+    <string name="score_info_body">The Running Score (0–100) is based on:\n\n• Temperature: Ideal range is 5–15°C\n• Precipitation: Rain and snow reduce the score\n• Wind Speed: High winds reduce the score\n\nScore ranges:\n80–100: Perfect\n60–79: Good\n40–59: Manageable\n20–39: Challenging\n0–19: Stay inside</string>
+    <string name="celsius_unit">°C</string>
+    <string name="kmh_unit">km/h</string>
+    <string name="mm_unit">mm</string>
+    <string name="weather_data_unavailable">Weather data not available.</string>
+    <string name="back_button">Back</string>
+</resources>
